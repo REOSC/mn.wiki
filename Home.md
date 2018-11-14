@@ -21,3 +21,7 @@ Or use as service:
 `sudo cp reosc-node  /usr/bin/reosc`
 
 `sudo systemctl start reosc.service`
+
+For use node for pool run as:
+
+`./reosc-node —chain=reosc —jsonrpc-interface 127.0.0.1 —author 0x270b2898e97fcb939106490921080eeda97baeb7 —unlock 0x270b2898e97fcb939106490921080eeda97baeb7 —passwod /home/me/password.txt`
