@@ -39,26 +39,64 @@ First of all you need Ubuntu 16.04 64 bit as operation system for your new node 
     `sudo ufw status`
 
 
-1. Download node file:
+1. **Download node** file:
 
     `wget https://github.com/REOSC/mn/releases/download/2.1.4/reosc-node`
 
-2. Mark it as a programm:
+2. **Mark it** as a program:
 
     `chmod +x reosc-node`
 
-3. Run it:
+3. **Run** it:
 
     `./reosc-node --chain=reosc`
 
-Or use as service:
+***
 
-`sudo systemctl stop reosc.service`
+Or **use as service** create a service file reosc.service in /etc/systemd/system directory:
 
-`sudo cp reosc-node  /usr/bin/reosc`
+    `[Unit]`
 
-`sudo systemctl start reosc.service`
+    `Description=REOSC Node -- MasterNode service`
 
-For use node for pool run as:
+    `After=network.target`
 
-`./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author 0x270b2898e97fcb939106490921080eeda97baeb7 --unlock 0x270b2898e97fcb939106490921080eeda97baeb7 --passwod /home/me/password.txt`
+
+    `[Service]`
+
+    `Type=simple`
+
+    `Restart=always`
+
+    `RestartSec=30s`
+
+    `ExecStart=/usr/bin/reosc --chain=reosc `
+
+
+    `[Install]`
+
+    `WantedBy=default.target`
+
+**Next **
+
+    `sudo systemctl stop reosc.service` # stop service if it is already running
+
+    `sudo cp reosc-node  /usr/bin/reosc`
+
+    `sudo systemctl start reosc.service` # Start Node service
+
+    `sudo systemctl enable reosc.service` # Enable Node service at boot of computer
+
+    `sudo systemctl status -n50 reosc.service` # Show first 50 lines of status of Node service
+
+***
+
+For use node **for pool** run as:
+
+    `./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author 0x270b2898e97fcb939106490921080eeda97baeb7 --unlock 0x270b2898e97fcb939106490921080eeda97baeb7 --passwod /home/me/password.txt`
+
+**Now you have the REOSC Node**.
+
+Next - MasterNode setup.
+
+...
