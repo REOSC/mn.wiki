@@ -55,39 +55,26 @@ First of all you need Ubuntu 16.04 64 bit as operation system for your new node 
 
 Or **use as service** create a service file reosc.service in /etc/systemd/system directory:
 
-    `[Unit]`
+    [Unit]
+    Description=REOSC Node -- MasterNode service
+    After=network.target
 
-    `Description=REOSC Node -- MasterNode service`
+    [Service]
+    Type=simple
+    Restart=always
+    RestartSec=30s
+    ExecStart=/usr/bin/reosc --chain=reosc 
 
-    `After=network.target`
+    [Install]
+    WantedBy=default.target
 
+**Next**
 
-    `[Service]`
-
-    `Type=simple`
-
-    `Restart=always`
-
-    `RestartSec=30s`
-
-    `ExecStart=/usr/bin/reosc --chain=reosc `
-
-
-    `[Install]`
-
-    `WantedBy=default.target`
-
-**Next **
-
-    `sudo systemctl stop reosc.service` # stop service if it is already running
-
-    `sudo cp reosc-node  /usr/bin/reosc`
-
-    `sudo systemctl start reosc.service` # Start Node service
-
-    `sudo systemctl enable reosc.service` # Enable Node service at boot of computer
-
-    `sudo systemctl status -n50 reosc.service` # Show first 50 lines of status of Node service
+    sudo systemctl stop reosc.service # Stop Node service if it is already running
+    sudo cp reosc-node /usr/bin/reosc
+    sudo systemctl start reosc.service # Start Node service
+    sudo systemctl enable reosc.service # Enable Node service at boot of computer
+    sudo systemctl status -n50 reosc.service # Show first 50 lines of status of Node service
 
 ***
 
