@@ -22,21 +22,14 @@ First of all you need Ubuntu 16.04 64 bit as operation system for your new node 
 
 3. Now **install a firewall and fail2ban**. We’ll lock down all the ports except the one needed by SSH and for REOSC node port - 30303.  
 
-    `sudo apt install -y ufw fail2ban`
-
-    `sudo systemctl enable fail2ban && sudo systemctl start fail2ban`
-
-    `sudo ufw allow ssh/tcp`
-
-    `sudo ufw limit ssh/tcp`
-
-    `sudo ufw allow 30303/tcp`
-
-    `sudo ufw logging on`
-
-    `sudo ufw enable`
-
-    `sudo ufw status`
+     sudo apt install -y ufw fail2ban
+     sudo systemctl enable fail2ban && sudo systemctl start fail2ban
+     sudo ufw allow ssh/tcp
+     sudo ufw limit ssh/tcp
+     sudo ufw allow 30303/tcp 
+     sudo ufw logging on
+     sudo ufw enable 
+     sudo ufw status
 
 
 1. **Download node** file:
@@ -80,7 +73,7 @@ Or **use as service** create a service file reosc.service in /etc/systemd/system
 
 For use node **for pool** run as:
 
-    `./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author 0x270b2898e97fcb939106490921080eeda97baeb7 --unlock 0x270b2898e97fcb939106490921080eeda97baeb7 --passwod /home/me/password.txt`
+     ./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author 0x270b2898e97fcb939106490921080eeda97baeb7 --unlock 0x270b2898e97fcb939106490921080eeda97baeb7 --passwod /home/me/password.txt
 
 **Now you have the REOSC Node**.
 
