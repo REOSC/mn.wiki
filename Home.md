@@ -73,7 +73,7 @@ Or **use as service** create a service file reosc.service in /etc/systemd/system
 
 For use node **for pool** run as:
 
-     ./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author 0x270b2898e97fcb939106490921080eeda97baeb7 --unlock 0x270b2898e97fcb939106490921080eeda97baeb7 --passwod /home/me/password.txt
+     ./reosc-node --chain=reosc --jsonrpc-interface 127.0.0.1 --author <pool wallet> --unlock <pool wallet> --password <full path to passwordfile>
 
 **Now you have the REOSC Node**.
 
