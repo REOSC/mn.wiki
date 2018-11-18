@@ -22,16 +22,15 @@ First of all you need Ubuntu 16.04 64 bit as operation system for your new node 
 
 3. Now **install a firewall and fail2ban**. We’ll lock down all the ports except the one needed by SSH and for REOSC node port - 30303.  
 
-     sudo apt install -y ufw fail2ban
-     sudo systemctl enable fail2ban && sudo systemctl start fail2ban
-     sudo ufw allow ssh/tcp
-     sudo ufw limit ssh/tcp
-     sudo ufw allow 30303/tcp 
-     sudo ufw logging on
-     sudo ufw enable 
-     sudo ufw status
-
-
+    ```sudo apt install -y ufw fail2ban
+    sudo systemctl enable fail2ban && sudo systemctl start fail2ban
+    sudo ufw allow ssh/tcp
+    sudo ufw limit ssh/tcp
+    sudo ufw allow 30303/tcp 
+    sudo ufw allow 8545/tcp 
+    sudo ufw logging on
+    sudo ufw enable
+    sudo ufw status
 1. **Download node** file:
 
     `wget https://github.com/REOSC/mn/releases/download/2.1.4/reosc-node`
