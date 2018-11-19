@@ -55,7 +55,7 @@ Or **use as service** create a service file reosc.service in /etc/systemd/system
     Type=simple
     Restart=always
     RestartSec=30s
-    ExecStart=/usr/bin/reosc --chain=reosc 
+    ExecStart=/usr/bin/reosc-node --chain=reosc 
 
     [Install]
     WantedBy=default.target
@@ -63,7 +63,7 @@ Or **use as service** create a service file reosc.service in /etc/systemd/system
 **Next**
 
     sudo systemctl stop reosc.service # Stop Node service if it is already running
-    sudo cp reosc-node /usr/bin/reosc
+    sudo cp reosc-node /usr/bin/reosc-node
     sudo systemctl start reosc.service # Start Node service
     sudo systemctl enable reosc.service # Enable Node service at boot of computer
     sudo systemctl status -n50 reosc.service # Show first 50 lines of status of Node service
