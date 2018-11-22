@@ -76,6 +76,4 @@ For use node **for pool** run as:
 
 **Now you have the REOSC Node**.
 
-Next - MasterNode setup.
-
-...
+Next - [MasterNode](https://github.com/REOSC/mn/wiki/REOSC-MasterNode-(MN)-service) setup.
