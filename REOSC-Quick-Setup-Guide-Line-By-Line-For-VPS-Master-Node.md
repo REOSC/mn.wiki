@@ -2,7 +2,7 @@
 
 * **Quick And Easy Just Copy And Paste Line By Line Editing Anything Within Brackets <---> Replacing With Your Personal Required Information ***** Remember To Remove The Brackets.** 
 
-* **Remember VPS Providers Have Additional Firewalls That Must Have Ports Opened In Addition To The UFW Permissions. Edit The Settings On Your VPS Providers Web Interface Most Times It Is Where You View Your Contracts.**
+* **NOTE! VPS Providers Have Additional Firewalls That Must Have Ports Opened In Addition To The UFW Firewall. Edit The Settings On Your VPS Providers Web Interface Most Times It Is Where You View Your Contracts.**
 
 * **Everything With $ Before It Is A line You Must Copy And Paste Into Terminal.**
 
