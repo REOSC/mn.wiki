@@ -1,4 +1,4 @@
-# Welcome to the ![](http://explorer.reosc.io/img/explorer-logo.png) Masternode wiki!
+# Welcome to the REOSC Masternode wiki!
 
 # Information Regarding REOSC Masternode [INFO](https://github.com/REOSC/mn/wiki/1.-REOSC-MasterNode-(MN)-service)
 
