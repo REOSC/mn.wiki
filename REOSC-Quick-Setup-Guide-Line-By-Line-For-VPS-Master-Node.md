@@ -169,11 +169,11 @@
     
     2-Open RPC port: 8545
 
-    3-MN enode://49d11acf7cxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    3-MN enode://36468cebc2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
-    4-Tx number: 0x9d0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx6b98a953122c8e
+    4-Tx number: 0x9d0xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx22c8e
 
-    5-Wallet address: <Wallet You Sent the MN Funds To>
+    5-Wallet address: < Your Wallet You Sent the MN Funds To >
 
 
 
