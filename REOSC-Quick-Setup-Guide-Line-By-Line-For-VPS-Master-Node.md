@@ -154,8 +154,8 @@
 
 ## Refer To Photo Below As An Example
 
-![](https://github.com/My-Kings/REOSC-Master-Node-Steps/blob/master/apply%20the%20extra%20data.JPG?raw=true)
 
+![](https://github.com/My-Kings/REOSC-Master-Node-Steps/blob/master/apply%20the%20extra%20data.JPG?raw=true)
 
 
 
