@@ -148,7 +148,7 @@
 
 > Public node URL: enode://  36468cebc2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx@Your-IP-Showing:30303
 
-## Copy The First 10 Characters Adding "0x" In Front On The +Advanced: Add Data Section Within MEW As You Make The Transaction Of Either 250,000 Or 1.5 Mill REOSC To A New MyEtherWallet Wallet.
+## Copy The First 10 Characters Adding "0x" In Front On The +Advanced: Add Data Section Within MEW As You Make The Transaction Of Either 250,000 Or 2.5 Mill REOSC To A New MyEtherWallet Wallet.
 
     Example 0x36468cebc2
 
