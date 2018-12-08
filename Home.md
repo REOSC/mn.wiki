@@ -7,3 +7,5 @@
 * Masternode Configure Guide [MN Config](https://github.com/REOSC/mn/wiki/3.-REOSC-MasterNode-(MN)-Setup)
 
 * For Quick Line By Line VPS Masternode Guide [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node)
+
+* Add Your Node To [REOSC-Stats](https://github.com/REOSC/mn/wiki/Adding-Your-Masternode-to-REOSC-Stats-Page)
