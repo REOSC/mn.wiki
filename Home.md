@@ -8,4 +8,4 @@
 
 * For Quick Line By Line VPS Masternode Guide [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node)
 
-* Add Your Masternode To [REOSC-Stats](https://github.com/REOSC/mn/wiki/Adding-Your-Masternode-to-REOSC-Stats-Page)
+* Add Your Masternode To [REOSC-Stats](http://stats.reosc.io)Instructions to follow Here: [reosc-api Wiki](https://github.com/REOSC/mn/wiki/Adding-Your-Masternode-to-REOSC-Stats-Page)
