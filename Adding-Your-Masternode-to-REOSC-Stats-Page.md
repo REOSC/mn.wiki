@@ -20,13 +20,25 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
 ## now run:
 
+    $ tmux new
+
     $ cd ~/reosc-api
 
     $ npm start
 
-## Now you Can modify node.js file LINE25: to update your Masternodes Name when connected to our stats server.
+    to exit without stopping the process 
+    $ control+b, Then tap d
+
+## If you want you can modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
 
     $ cd lib/node.js
 
     LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
 
+    Following the edit, you must Open the tmux window again and restart npm
+
+    $ tmux attach
+
+    $ control+c will stop the process
+
+    $ npm start will restart it
