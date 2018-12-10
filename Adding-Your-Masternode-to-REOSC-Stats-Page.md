@@ -41,4 +41,4 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ control+c will stop the process
 
-    $ npm start will restart it
+    $ npm start
