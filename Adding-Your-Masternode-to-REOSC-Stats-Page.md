@@ -12,7 +12,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ cd ~/
 
-    $ git clone https://github.com/REOSC/reosc-api
+    $ wget clone https://github.com/REOSC/reosc-api
 
     $ cd reosc-api
 
