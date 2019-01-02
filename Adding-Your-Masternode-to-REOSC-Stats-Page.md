@@ -2,9 +2,9 @@ REOSC Network Intelligence API
 ============
 This is the backend service which runs along with reosc-node and tracks the network status, fetches information through JSON-RPC and connects through WebSockets to [reosc-netstats](http://stats.reosc.io) to feed information. For full install instructions please read the [wiki](https://github.com/REOSC/mn/wiki).
 
-## Prerequisite
+## Prerequisite Needed to work.
 * reosc-node
-* npm
+* npm (Install by typing $ sudo apt install npm )
 
 ### Hi! 
 ## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page
