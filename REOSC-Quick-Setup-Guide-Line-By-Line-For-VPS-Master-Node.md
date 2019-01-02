@@ -148,8 +148,8 @@
 
 > Public node URL: enode://  36468cebc2xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx@Your-IP-Showing:30303
 
-## Make a New Wallet for the Masternode funds send the required Funds to it but include the required information.  Copy The First 10 Characters Adding "0x" In Front On The +Advanced: Add Data Section Within MEW As You Make The Transaction Exact Amount Of Either 250,000 or 2,500,000 REOSC To the Newly created MyEtherWallet Wallet.
-there are only 2 types of Nodes small or large.
+## Make a New Wallet for the Masternode funds send the required Funds to it but include the required information.  Copy The First 10 Characters Adding "0x" In Front On The +Advanced: Add Data Section Within MEW As You Make The Transaction Exact Amount Of Either 250,000 or 2,500,000 REOSC To the Newly created MyEtherWallet Wallet. ****Reminder There are only 2 types of Nodes small or large.
+
 
     Example 0x36468cebc2
 
