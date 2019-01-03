@@ -140,7 +140,7 @@
 
 
 ***
-## Enter Command Below Removing Brackets And Adding <Your Public IP Address> 
+## Enter Command Below Removing Brackets And Adding < Your Public IP Address > 
 
     $ curl --data '{"method":"parity_enode","params":[],"id":1,"jsonrpc":"2.0"}' -H "Content-Type: application/json" -X POST <public ip Address>:8545
 
