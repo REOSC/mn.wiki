@@ -31,7 +31,9 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
 ## If you want you can modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
 
-    $ cd lib/node.js
+    $ cd lib
+
+    $ nano node.js
 
     LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
 
