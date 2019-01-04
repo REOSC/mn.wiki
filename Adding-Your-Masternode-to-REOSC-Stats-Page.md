@@ -1,5 +1,5 @@
 ### Hi! 
-## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) ( http://stats.reosc.io )
+## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Webpage ( http://stats.reosc.io )
 
 REOSC Network Intelligence API
 ============
