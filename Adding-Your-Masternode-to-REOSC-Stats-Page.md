@@ -24,7 +24,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ npm install
 
-## If you want you can modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
+## Modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
 
     $ cd ~/reosc-api
 
