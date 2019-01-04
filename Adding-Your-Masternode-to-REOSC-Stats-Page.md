@@ -7,10 +7,16 @@ This is the backend service which runs along with reosc-node and tracks the netw
 * npm (Install by typing $ sudo apt install npm )
 * nodejs ( Install by typing $ sudo apt install nodejs-legacy )
 ### Hi! 
-## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page
-    http://stats.reosc.io
+## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page ( http://stats.reosc.io )
+## Install api software    
 
     $ cd ~/
+
+    $ sudo apt-get update
+
+    $ sudo apt install npm
+
+    $ sudo apt install nodejs-legacy
 
     $ git clone https://github.com/REOSC/reosc-api
 
@@ -18,9 +24,21 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ npm install
 
+## If you want you can modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
+
+    $ cd ~/reosc-api
+
+    $ cd lib && nano node.js
+
+    $ nano node.js
+
+    LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
+
+    Controle + x ( Save and Exit )
+
 ## now run:
 
-    $ tmux new
+    $ tmux new -s node
 
     $ cd ~/reosc-api
 
@@ -28,19 +46,5 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     to exit without stopping the process 
     $ control+b, Then tap d
-
-## If you want you can modify node.js file LINE25: to update your Masternodes Name that will show up on the stats web page.
-
-    $ cd lib
-
-    $ nano node.js
-
-    LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
-
-    Following the edit, you must Open the tmux window again and restart npm
-
-    $ tmux attach
-
-    $ control+c will stop the process
-
-    $ npm start
+    To re-attach
+    $ tmux attach -t node
