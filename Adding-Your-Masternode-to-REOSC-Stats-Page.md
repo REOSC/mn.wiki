@@ -36,7 +36,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
 
-    Controle + x ( Save and Exit )
+    Control+x ( Save and Exit )
 
 ## Now To Run The Process:
 
