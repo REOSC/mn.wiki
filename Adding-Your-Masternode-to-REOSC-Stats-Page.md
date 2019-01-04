@@ -4,8 +4,8 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
 ## Prerequisite Needed to work.
 * reosc-node ( Install by following [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node) )
-* npm (Install by typing $ sudo apt install npm )
-* nodejs ( Install by typing $ sudo apt install nodejs-legacy )
+* npm 
+* nodejs 
 ### Hi! 
 ## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page ( http://stats.reosc.io )
 ## Install api software    
