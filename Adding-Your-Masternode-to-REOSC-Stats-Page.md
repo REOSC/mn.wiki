@@ -33,7 +33,13 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ cd lib && nano node.js
 
-    LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
+    *Using control+w ( Search for "REOSC_Masternode"; ) Edit to the Name You want to call Your MN
+
+    Otherwise, Find it at LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
+
+    *Using control+w again ( Search 'localhost' Change to 'Your Public IP Address' ) 
+
+    Otherwise, Find it at LINE138 : (process.env.RPC_HOST || 'Your Public IP Address') + ':' + (process.env.RPC_PORT |$
 
     Control+x ( Save and Exit )
 
