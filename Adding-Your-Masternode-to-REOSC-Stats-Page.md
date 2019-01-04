@@ -39,7 +39,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     *Using control+w again ( Search 'localhost' Change to 'Your Public IP Address' ) 
 
-    Otherwise, Find it at LINE138 : (process.env.RPC_HOST || 'Your Public IP Address') + ':' + (process.env.RPC_PORT |$
+    Otherwise, Find it at LINE138 : (process.env.RPC_HOST || 'Your Public IP Address') + ':' + 
 
     Control+x ( Save and Exit )
 
