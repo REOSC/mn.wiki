@@ -93,3 +93,6 @@ This is the backend service which runs along with reosc-node and tracks the netw
     $ control + c ( To stop the process )
 
     $ npm start ( To start api again )
+
+    Again then to exit without stopping the process 
+    $ control+b, Then tap d
