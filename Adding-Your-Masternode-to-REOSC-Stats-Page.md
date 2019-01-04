@@ -1,5 +1,5 @@
 ### Hi! 
-## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page ( http://stats.reosc.io )
+## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) ( http://stats.reosc.io )
 
 REOSC Network Intelligence API
 ============
@@ -53,7 +53,9 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
 ## If you would like to Have your Node's Version information to populate:
 
-    You Must Modify This File adding an --author to it,  any REOSC based address will work does NOT affect the MN function or your payouts. ( See Example below )
+    You Must Modify This File adding an --author to it,
+    any REOSC based address will work does NOT affect the MN function or your payouts.
+    ( See Example below )
 
     $ sudo nano /etc/systemd/system/reosc.service
 
@@ -68,8 +70,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
     Type=simple
     Restart=always
     RestartSec=30s
-    ExecStart=/usr/bin/reosc-node --chain=reosc --jsonrpc-interface <Your 
-    External IP address> --author "0x34faaa028162c4d4e92db6abfa236a8e90ff2fc3"
+    ExecStart=/usr/bin/reosc-node --chain=reosc --jsonrpc-interface <Your External IP address> --author "0x34faaa028162c4d4e92db6abfa236a8e90ff2fc3"
     
     [Install]
     WantedBy=default.target
@@ -84,13 +85,13 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ sudo systemctl restart reosc.service
 
-## Access TMUX and stop then restart the api:
+## Access TMUX then stop and restart the api:
 
     $ cd ~/
 
     $ tmux attach -t node
 
-    $ control + c ( To stop the process )
+    $ control+c ( To stop the process )
 
     $ npm start ( To start api again )
 
