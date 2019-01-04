@@ -48,8 +48,11 @@ This is the backend service which runs along with reosc-node and tracks the netw
     $ npm start
 
     to exit without stopping the process 
-    $ control+b, Then tap d
+
+    control+b, Then tap d
+
     To re-attach
+
     $ tmux attach -t node
 
 ## If you would like to Have your Node's Version information to populate:
@@ -97,7 +100,8 @@ This is the backend service which runs along with reosc-node and tracks the netw
     $ npm start ( To start api again )
 
     Again then to exit without stopping the process 
-    $ control+b, Then tap d
+
+    control+b, Then tap d
 
 
 ## All Done Check Stats On Webpage. [REOSC-Net-STATS](http://stats.reosc.io/)
