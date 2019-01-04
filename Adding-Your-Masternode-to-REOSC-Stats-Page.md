@@ -33,8 +33,6 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ cd lib && nano node.js
 
-    $ nano node.js
-
     LINE25 : var INSTANCE_NAME = "REOSC_Masternode";
 
     Control+x ( Save and Exit )
