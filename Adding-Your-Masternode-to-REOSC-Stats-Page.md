@@ -1,13 +1,15 @@
+### Hi! 
+## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page ( http://stats.reosc.io )
+
 REOSC Network Intelligence API
 ============
-This is the backend service which runs along with reosc-node and tracks the network status, fetches information through JSON-RPC and connects through WebSockets to [reosc-netstats](http://stats.reosc.io) to feed information. For full install instructions please read the [wiki](https://github.com/REOSC/mn/wiki).
+This is the backend service which runs along with reosc-node and tracks the network status, fetches information through JSON-RPC and connects through WebSockets to [reosc-netstats](http://stats.reosc.io) to feed information. For full Masternode install instructions please read the [wiki](https://github.com/REOSC/mn/wiki).
 
 ## Prerequisite Needed to work.
 * reosc-node ( Install by following [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node) )
 * npm 
 * nodejs 
-### Hi! 
-## We would love to see your node working on [REOSC-Net-STATS](http://stats.reosc.io/) Page ( http://stats.reosc.io )
+
 ## Install api software    
 
     $ cd ~/
@@ -36,7 +38,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     Controle + x ( Save and Exit )
 
-## now run:
+## Now To Run The Process:
 
     $ tmux new -s node
 
@@ -48,3 +50,46 @@ This is the backend service which runs along with reosc-node and tracks the netw
     $ control+b, Then tap d
     To re-attach
     $ tmux attach -t node
+
+## If you would like to Have your Node's Version information to populate:
+
+    You Must Modify This File adding an --author to it,  any REOSC based address will work does NOT affect the MN function or your payouts. ( See Example below )
+
+    $ sudo nano /etc/systemd/system/reosc.service
+
+***
+
+
+    [Unit]
+    Description=REOSC Node -- MasterNode service
+    After=network.target
+    
+    [Service]
+    Type=simple
+    Restart=always
+    RestartSec=30s
+    ExecStart=/usr/bin/reosc-node --chain=reosc --jsonrpc-interface <Your 
+    External IP address> --author "0x34faaa028162c4d4e92db6abfa236a8e90ff2fc3"
+    
+    [Install]
+    WantedBy=default.target
+
+
+
+***
+
+## Restart the Master Node:
+
+    $ sudo systemctl daemon-reload 
+
+    $ sudo systemctl restart reosc.service
+
+## Access TMUX and stop then restart the api:
+
+    $ cd ~/
+
+    $ tmux attach -t node
+
+    $ control + c ( To stop the process )
+
+    $ npm start ( To start api again )
