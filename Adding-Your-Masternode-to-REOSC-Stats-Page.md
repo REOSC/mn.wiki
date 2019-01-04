@@ -3,7 +3,8 @@
 
 REOSC Network Intelligence API
 ============
-This is the backend service which runs along with reosc-node and tracks the network status, fetches information through JSON-RPC and connects through WebSockets to [reosc-netstats](http://stats.reosc.io) to feed information. For full Masternode install instructions please read the [wiki](https://github.com/REOSC/mn/wiki).
+This is the backend service which runs along with reosc-node and tracks the network status, fetches information through JSON-RPC and connects through WebSockets to [reosc-netstats](http://stats.reosc.io) to feed information. For full Masternode install instructions please read the [wiki](https://github.com/REOSC/mn/wiki). Everything with a $ is copy and paste, Everything else is just instruction.
+
 
 ## Prerequisite Needed to work.
 * reosc-node ( Install by following [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node) )
