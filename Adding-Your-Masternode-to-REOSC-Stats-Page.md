@@ -8,8 +8,10 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
 ## Prerequisite Needed to work.
 * reosc-node ( Install by following [Quick VPS](https://github.com/REOSC/mn/wiki/REOSC-Quick-Setup-Guide-Line-By-Line-For-VPS-Master-Node) )
-* npm 
-* nodejs 
+* npm ( To install see install api software section below )
+* nodejs ( To install see install api software section below )
+* git ( To install see install api software section below )
+* REOSC-API ( To install see install api software section below ) 
 
 ## Install api software    
 
