@@ -64,7 +64,7 @@
 
     $ sudo apt-get update
 
-    $ wget https://github.com/REOSC/mn/releases/download/2.1.4/reosc-node
+    $ https://github.com/REOSC/reosc-node/releases/download/2.1.6/reosc-node
 
     $ chmod +x reosc-node
 
