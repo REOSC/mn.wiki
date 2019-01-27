@@ -19,11 +19,7 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ sudo apt-get update
 
-    $ sudo apt install npm
-
-    $ sudo apt install nodejs-legacy
-
-    $ sudo apt-get install git
+    $ sudo apt install npm nodejs-legacy git
 
     $ git clone https://github.com/REOSC/reosc-api
 
