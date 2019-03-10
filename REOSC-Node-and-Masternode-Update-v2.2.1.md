@@ -46,7 +46,7 @@
 
     $ Combine ( Control + b ) Then tap ( d ) 
 
-## Now you can verify that your Masternode is again running from your web browser at: http://stats.reosc.io/
+## Now you can verify that your Masternode is again running at: http://stats.reosc.io/
 
     
 
