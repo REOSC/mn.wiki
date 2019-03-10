@@ -27,7 +27,7 @@
 
 ## Replace the old REOSC-Node
 
-    $ sudo cp reosc-node /usr/bin/reosc-node
+    $ sudo mv reosc-node /usr/bin/reosc-node
 
 
 
