@@ -42,5 +42,9 @@
 
     $ npm start
 
+## Then exit TMUX without terminating the process 
+
+    $ Combine ( Control + b ) Then tap ( d ) 
+
 # All Done :)  
 ![](http://explorer.reosc.io/img/explorer-logo.png)
