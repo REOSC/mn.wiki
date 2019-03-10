@@ -16,7 +16,7 @@
     $ sudo apt-get update
 
     $ sudo wget https://github.com/REOSC/reosc-node/releases/download/2.2.1/reosc-node && sudo chmod +x reosc-node
-
+    
 
 
 ## You Need To Stop Node Service Use:
