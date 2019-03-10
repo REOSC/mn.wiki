@@ -36,7 +36,7 @@
 
     $ sudo systemctl status -n50 reosc.service 
 
-## If you are running the NPM for our stats page in TMUX you must restart it.
+## If you are running the NPM for our reosc-stats page using TMUX you must restart it:
 
     $ tmux att
 
