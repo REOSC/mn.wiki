@@ -1,4 +1,4 @@
-# REOSC-Masternode Update Made Easy.
+# REOSC-Node and Masternode Update v2.2.1 Made Easy.
 
 * **Quick And Easy Just Copy And Paste Line By Line 
 
