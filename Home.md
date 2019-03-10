@@ -1,5 +1,7 @@
 * Welcome to the REOSC Masternode wiki!
 
+* For Quick Line By Line Update for REOSC-Node and Masternode [Quick Update](https://github.com/REOSC/mn/wiki/REOSC-Node-and-Masternode-Update-v2.2.1)
+
 * Information Regarding REOSC Masternode [INFO](https://github.com/REOSC/mn/wiki/1.-REOSC-MasterNode-(MN)-service)
 
 * Pool REOSC-Node Setup Guide [Node](https://github.com/REOSC/mn/wiki/2.-REOSC-Node-setup-guide)
