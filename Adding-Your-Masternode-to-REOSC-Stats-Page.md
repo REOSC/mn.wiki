@@ -50,7 +50,27 @@ This is the backend service which runs along with reosc-node and tracks the netw
 
     $ cd ~/reosc-api
 
-    $ npm start
+##  Make a batch start.bash
+
+    $ nano start.bash
+
+        #!/bin/bash
+
+        while true; do
+        npm start
+        done
+
+##  Save it ( control x ) Then Run command
+
+    $ chmod +x start.bash
+
+##  Run the .bash
+
+    $ ./start.bash
+
+    And it will connect automatically.
+
+    Binaries for Linux Ubuntu 16.04 64bit
 
     to exit without stopping the process 
 
