@@ -1,4 +1,4 @@
-# REOSC-Node and Masternode Update v2.2.1 Made Easy.
+# REOSC-Node and Masternode Update v2.2.2 Made Easy.
 
 * **Quick And Easy Just Copy And Paste Line By Line 
 
@@ -15,7 +15,7 @@
 
     $ sudo apt-get update
 
-    $ sudo wget https://github.com/REOSC/reosc-node/releases/download/2.2.1/reosc-node && sudo chmod +x reosc-node
+    $ sudo wget https://github.com/REOSC/reosc-node/releases/download/2.2.2/reosc-node && sudo chmod +x reosc-node
     
 
 
